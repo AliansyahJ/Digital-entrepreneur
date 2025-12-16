@@ -1,19 +1,16 @@
-const searchInput = document.getElementById('searchInput');
-const jobCards = document.querySelectorAll('.job-card');
-
-searchInput.addEventListener('keyup', () => {
-  const keyword = searchInput.value.toLowerCase();
-  jobCards.forEach(card => {
-    card.style.display = card.innerText.toLowerCase().includes(keyword)
-      ? 'block'
-      : 'none';
+// Efek navbar saat scroll
+window.addEventListener('scroll', () => {
+  const navbar = document.querySelector('.navbar');
+  if (window.scrollY > 50) {
+    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+  } else {
+    navbar.style.boxShadow = 'none';
+  }
+});
+document.querySelectorAll('.dropdown > a').forEach(menu => {
+  menu.addEventListener('click', e => {
+    e.preventDefault();
+    menu.nextElementSibling.classList.toggle('show');
   });
 });
 
-function hubungiWA() {
-  window.open('https://wa.me/6281234567890', '_blank');
-}
-
-function toggleDark() {
-  document.body.classList.toggle('dark');
-}
