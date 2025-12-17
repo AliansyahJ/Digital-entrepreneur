@@ -65,15 +65,19 @@ body {
 }
 
 /* DROPDOWN */
+.dropdown {
+  position: relative;
+}
 .dropdown-menu {
   display: none;
   position: absolute;
-  top: 35px;
+  top: 100%;
   left: 0;
   background: white;
   border-radius: 8px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
   overflow: hidden;
+  z-index: 1000;
 }
 
 .dropdown-menu li a {
